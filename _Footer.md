@@ -1,0 +1,1 @@
+[ImpactGuard source](https://github.com/alexphillips-dev/ImpactGuard/tree/dev) · [Changelog](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/CHANGELOG.md) · [Report an issue](https://github.com/alexphillips-dev/ImpactGuard/issues) · [Sanitized diagnostics](https://github.com/alexphillips-dev/ImpactGuard/wiki/Diagnostics-and-Support)
