@@ -4,11 +4,11 @@
 
 ImpactGuard is a read-only Unraid plugin for tracing dependencies and planning maintenance. It connects Docker containers, virtual machines, networks, shares, pools, disks, and storage paths to the observations that explain those relationships.
 
-This wiki covers the **2026.12.10.01 stable release** for x86-64 Unraid 7.2.9 and later in the 7.2, 7.3, and 7.4 series. The installation guide explains how to install, update, or switch from the dev channel. [GitHub release](https://github.com/alexphillips-dev/ImpactGuard/releases/tag/v2026.12.10.01) · [Installation and updates](https://github.com/alexphillips-dev/ImpactGuard/wiki/Installation-and-Updates)
+This wiki covers the stable release for x86-64 Unraid 7.2.9 and later in the 7.2, 7.3, and 7.4 series. The installation guide covers both channels and explains how to switch between them. [Latest stable release](https://github.com/alexphillips-dev/ImpactGuard/releases/latest) · [Installation and updates](https://github.com/alexphillips-dev/ImpactGuard/wiki/Installation-and-Updates)
 
 ## Start here
 
-1. In Unraid, open **Plugins → Install Plugin** and paste the stable installer URL. For an existing stable install, use **Plugins → Check for Updates**. [Stable installer](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/main/impactguard.plg)
+1. In Unraid, open **Plugins → Install Plugin** and paste your channel's URL. Stable is recommended for regular use. [Stable installer](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/main/impactguard.plg) · [Dev preview installer](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/dev/impactguard.plg)
 2. Open **ImpactGuard** in the top navigation. The workspace opens the saved inventory when available and requests one capture on page load.
 3. Select a familiar container, VM, share, or pool in **Dependency Map**. Click a component or connector to see its evidence.
 4. Use **Findings** to review current issues, or **Planner** to preview an outage or maintenance sequence.

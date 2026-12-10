@@ -1,18 +1,31 @@
 # Installation and updates
 
-The **2026.12.10.01 stable release** supports x86-64 Unraid **7.2.9 and later in the 7.2 series** and stable point releases in the **7.3 and 7.4 series**. The release page lists the installer, package, and checksum. [GitHub release](https://github.com/alexphillips-dev/ImpactGuard/releases/tag/v2026.12.10.01) · [Compatibility notes](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_COMPATIBILITY.md) · [Package verification](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_DEV_PACKAGE.md)
+ImpactGuard supports x86-64 Unraid **7.2.9 and later in the 7.2 series** and stable point releases in the **7.3 and 7.4 series**. The stable release page lists the installer, package, and checksum. [Latest stable release](https://github.com/alexphillips-dev/ImpactGuard/releases/latest) · [Compatibility notes](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_COMPATIBILITY.md) · [Package verification](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_DEV_PACKAGE.md)
 
 ## Install from the Unraid WebGUI
 
-1. Open **Plugins → Install Plugin**.
-2. Paste this manifest URL and install.
+Open **Plugins → Install Plugin**, paste the URL for your chosen channel, and install.
 
-   ```text
-   https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/main/impactguard.plg
-   ```
+### Stable release · `main`
 
-3. Open **ImpactGuard** from Unraid's main navigation. The first inventory capture starts automatically. If you use an older `/Settings/ImpactGuard` bookmark, follow its link to the current page at `/ImpactGuard`.
-4. Open **Diagnostics** and check **System summary** and **Data coverage**. A disabled or unavailable source can limit the current inventory. Use the collector reason to decide what to check. [Diagnostics and support](https://github.com/alexphillips-dev/ImpactGuard/wiki/Diagnostics-and-Support)
+Recommended for regular use. [Stable installer](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/main/impactguard.plg)
+
+```text
+https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/main/impactguard.plg
+```
+
+### Dev preview · `dev`
+
+Use the preview to test changes before they reach stable. [Dev installer](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/dev/impactguard.plg) · [Dev changelog](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/CHANGELOG.md)
+
+```text
+https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/dev/impactguard.plg
+```
+
+### Open ImpactGuard
+
+1. Open **ImpactGuard** from Unraid's main navigation. The first inventory capture starts automatically. If you use an older `/Settings/ImpactGuard` bookmark, follow its link to the current page at `/ImpactGuard`.
+2. Open **Diagnostics** and check **System summary** and **Data coverage**. A disabled or unavailable source can limit the current inventory. Use the collector reason to decide what to check. [Diagnostics and support](https://github.com/alexphillips-dev/ImpactGuard/wiki/Diagnostics-and-Support)
 
 The Dependency Map opens first. Select a component and inspect the source and age of its connections, then use **Planner** to preview a change. **History** becomes useful once two captures from the current boot are available. The optional Unraid Dashboard tile can be added from the Dashboard content manager and reads the existing capture summary. [Dependency Map](https://github.com/alexphillips-dev/ImpactGuard/wiki/Dependency-Map) · [Maintenance Planner](https://github.com/alexphillips-dev/ImpactGuard/wiki/Maintenance-Planner) · [History](https://github.com/alexphillips-dev/ImpactGuard/wiki/History)
 
@@ -24,11 +37,11 @@ The Dependency Map opens first. Select a component and inspect the source and ag
 
 The stable and dev manifests each pin a versioned archive by SHA-256. The package installer verifies staged bytes, preserves the runtime snapshot during a normal upgrade, and keeps the active archive plus one verified rollback archive when available. If activation fails and a verified predecessor exists, the installer attempts to restore that package and its watcher. A host with an enrolled release key requires a signed package through the separate verified install path. [Changelog](https://github.com/alexphillips-dev/ImpactGuard/blob/main/CHANGELOG.md) · [Package verification and signed installation](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_DEV_PACKAGE.md)
 
-## Choose a release channel
+## Switch channels
 
-**Check for Updates** follows the currently installed manifest. For early builds, use the dev installer URL and continue receiving dev updates. Both channels use the same plugin name in Unraid. [Dev installer](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/dev/impactguard.plg) · [Dev changelog](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/CHANGELOG.md)
+**Check for Updates** follows the installed channel. Both channels use the same plugin name in Unraid.
 
-To switch from dev to stable, compare the installed version with the current stable version. If stable is newer, paste the stable installer URL into **Plugins → Install Plugin**. If the installed dev version is the same or newer, save any reports you want to keep, remove ImpactGuard, and then install from the stable URL. Removing clears boot-local History. [Unraid 7.4.1 version check](https://github.com/unraid/webgui/blob/7.4.1/emhttp/plugins/dynamix.plugin.manager/scripts/plugin#L692-L731)
+To switch, compare the target version with the installed version. If the target is newer, paste that channel's URL into **Plugins → Install Plugin**. For an equal or older target, save any reports you want to keep, remove ImpactGuard, and then install from the target channel. Removing clears boot-local History. [Unraid 7.4.1 version check](https://github.com/unraid/webgui/blob/7.4.1/emhttp/plugins/dynamix.plugin.manager/scripts/plugin#L692-L731)
 
 ## Reinstall or remove
 
