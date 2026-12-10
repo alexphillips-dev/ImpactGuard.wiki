@@ -13,7 +13,7 @@ Check your **ImpactGuard version**, **Unraid version**, and the age of the displ
 | **Mover is active. File placement needs rechecking.** | Wait until Mover finishes and a fresh capture confirms placement. Storage findings and placement proof may be withheld meanwhile. Check **Data coverage** if revalidation remains pending after the watcher settles. |
 | The inventory refreshed but its history copy could not be saved | The Map can use the current capture. Verify that **History** lists readable captures and that a later refresh records an entry. If the warning repeats, download Diagnostics from that page. |
 
-[Native activity and refresh behavior](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/docs/integrations/UNRAID_NATIVE_ACTIVITY.md)
+[Native activity and refresh behavior](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_NATIVE_ACTIVITY.md)
 
 ## Coverage and unexpected relationships
 

@@ -41,7 +41,7 @@ Expected examples include a media share spread across several array disks, the a
 2. If its Evidence panel offers **Recheck file placement**, run that check when storage is settled. ImpactGuard prioritizes a bounded metadata check for the selected path.
 3. Choose **Use latest snapshot** in Planner after the new capture is available. Inspect the verified entries and the limitations in the selected scenario.
 
-Results can show checked files found only on a simulated unavailable pool, checked files with verified backing elsewhere, entries reported at multiple locations, and entries with unverified backing. These are counts of inspected entries. Two reported locations leave content equivalence unknown. A verified file loss can establish a partial impact for a workload while its overall availability remains uncertain. [Planner and storage verification contract](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/docs/architecture/API_CONTRACT.md#planner-simulation)
+Results can show checked files found only on a simulated unavailable pool, checked files with verified backing elsewhere, entries reported at multiple locations, and entries with unverified backing. These are counts of inspected entries. Two reported locations leave content equivalence unknown. A verified file loss can establish a partial impact for a workload while its overall availability remains uncertain. [Planner and storage verification contract](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/architecture/API_CONTRACT.md#planner-simulation)
 
 ## Review collector coverage
 
@@ -50,7 +50,7 @@ Results can show checked files found only on a simulated unavailable pool, check
 - **Unavailable** means a usable observation could not be established.
 - **Disabled** can be expected, such as when VM Manager is off.
 
-Open **Diagnostics → Data coverage** for the failing source, its reason, and its last observation. A fresh capture can contain retained records from an older source read. Current live evidence normally ages out after **15 minutes**, and independent source observations can expire before the enclosing capture. Storage proof can require revalidation sooner during Mover, a remount, or a watcher transition. [Troubleshooting](https://github.com/alexphillips-dev/ImpactGuard/wiki/Troubleshooting) · [Native activity details](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/docs/integrations/UNRAID_NATIVE_ACTIVITY.md)
+Open **Diagnostics → Data coverage** for the failing source, its reason, and its last observation. A fresh capture can contain retained records from an older source read. Current live evidence normally ages out after **15 minutes**, and independent source observations can expire before the enclosing capture. Storage proof can require revalidation sooner during Mover, a remount, or a watcher transition. [Troubleshooting](https://github.com/alexphillips-dev/ImpactGuard/wiki/Troubleshooting) · [Native activity details](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_NATIVE_ACTIVITY.md)
 
 ## Interpret a disk simulation
 

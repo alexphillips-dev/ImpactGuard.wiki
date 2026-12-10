@@ -9,11 +9,11 @@ Open **ImpactGuard** in Unraid's main navigation. The same workspace opens from 
 - The workspace tabs support arrow keys. The Dependency Map offers a keyboard-accessible diagram and a list view for reviewing the same relationships.
 - When ImpactGuard detects active Aurora enhancements, it hides the redundant heading injected by that theme on the ImpactGuard page.
 
-See the [locale registry](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/internal/server/static/locales/manifest.json) and [Dependency Map](https://github.com/alexphillips-dev/ImpactGuard/wiki/Dependency-Map).
+See the [locale registry](https://github.com/alexphillips-dev/ImpactGuard/blob/main/internal/server/static/locales/manifest.json) and [Dependency Map](https://github.com/alexphillips-dev/ImpactGuard/wiki/Dependency-Map).
 
 ## Dashboard tile
 
-In the Unraid **Dashboard**, use the dashboard content manager to show the **ImpactGuard** tile. It displays the saved capture's freshness, component and dependency counts, and sources that need review. Its link opens the main workspace. If the tile is waiting for a snapshot, open ImpactGuard to initiate its automatic capture. [Native dashboard source](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/integrations/unraid7/web/ImpactGuardDashboard.page)
+In the Unraid **Dashboard**, use the dashboard content manager to show the **ImpactGuard** tile. It displays the saved capture's freshness, component and dependency counts, and sources that need review. Its link opens the main workspace. If the tile is waiting for a snapshot, open ImpactGuard to initiate its automatic capture. [Native dashboard source](https://github.com/alexphillips-dev/ImpactGuard/blob/main/integrations/unraid7/web/ImpactGuardDashboard.page)
 
 ## Automatic refresh
 
@@ -29,4 +29,4 @@ ImpactGuard's native alerts are opt-in. To enable them, create `/boot/config/plu
 enabled=yes
 ~~~
 
-Unraid's notification settings control delivery. Alerts use fixed summaries for newly observed storage conditions such as a degraded pool, an array slot using parity emulation, a missing path, or a mount that needs verification. They link back to ImpactGuard for local details. Remove the `enabled=yes` setting to turn off ImpactGuard alerts. The configuration is preserved during plugin removal. [Native activity and alert behavior](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/docs/integrations/UNRAID_NATIVE_ACTIVITY.md)
+Unraid's notification settings control delivery. Alerts use fixed summaries for newly observed storage conditions such as a degraded pool, an array slot using parity emulation, a missing path, or a mount that needs verification. They link back to ImpactGuard for local details. Remove the `enabled=yes` setting to turn off ImpactGuard alerts. The configuration is preserved during plugin removal. [Native activity and alert behavior](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_NATIVE_ACTIVITY.md)

@@ -1,14 +1,14 @@
-![ImpactGuard banner](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/dev/docs/assets/banner.png)
+![ImpactGuard banner](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/main/docs/assets/banner.png)
 
 # ImpactGuard documentation
 
 ImpactGuard is a read-only Unraid plugin for tracing dependencies and planning maintenance. It connects Docker containers, virtual machines, networks, shares, pools, disks, and storage paths to the observations that explain those relationships.
 
-This wiki covers the **2026.12.09.20 dev preview**. The package targets x86-64 Unraid 7.2.9 and later in the 7.2, 7.3, and 7.4 series. The exact preview passed an isolated Unraid 7.4.1 install and upgrade rehearsal. See the installation guide for the scope of verification. [Release notes](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/docs/releases/2026.12.09.20.md) · [Installation and updates](https://github.com/alexphillips-dev/ImpactGuard/wiki/Installation-and-Updates)
+This wiki covers the **2026.12.10.01 stable release** for x86-64 Unraid 7.2.9 and later in the 7.2, 7.3, and 7.4 series. The installation guide explains how to install, update, or switch from the dev channel. [GitHub release](https://github.com/alexphillips-dev/ImpactGuard/releases/tag/v2026.12.10.01) · [Installation and updates](https://github.com/alexphillips-dev/ImpactGuard/wiki/Installation-and-Updates)
 
 ## Start here
 
-1. In Unraid, open **Plugins → Install Plugin** and paste the [dev installer URL](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/dev/impactguard.plg). For an existing dev install, use **Plugins → Check for Updates**.
+1. In Unraid, open **Plugins → Install Plugin** and paste the stable installer URL. For an existing stable install, use **Plugins → Check for Updates**. [Stable installer](https://raw.githubusercontent.com/alexphillips-dev/ImpactGuard/main/impactguard.plg)
 2. Open **ImpactGuard** in the top navigation. The workspace opens the saved inventory when available and requests one capture on page load.
 3. Select a familiar container, VM, share, or pool in **Dependency Map**. Click a component or connector to see its evidence.
 4. Use **Findings** to review current issues, or **Planner** to preview an outage or maintenance sequence.

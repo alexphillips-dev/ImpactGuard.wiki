@@ -10,7 +10,7 @@ ImpactGuard generates a manual recovery checklist from recorded dependencies. Th
 | `backup_present_unverified` | An operator record identifies a recent, readable backup in an independent failure domain. A matching successful restore drill is still needed. |
 | `verified_restore` | An operator record identifies a recent, readable, independent backup and a completed successful restore drill for the same artifact digest and scope. |
 
-The WebGUI displays the checklist with unknown readiness. Catalog evaluation runs only for the CLI invocation that reads it. Bring the plan to the actual maintenance window with current inventory, a verified rollback procedure, and the operator who will execute and validate the change. [Maintenance Planner](https://github.com/alexphillips-dev/ImpactGuard/wiki/Maintenance-Planner) · [Recovery implementation](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/internal/recovery/recovery.go)
+The WebGUI displays the checklist with unknown readiness. Catalog evaluation runs only for the CLI invocation that reads it. Bring the plan to the actual maintenance window with current inventory, a verified rollback procedure, and the operator who will execute and validate the change. [Maintenance Planner](https://github.com/alexphillips-dev/ImpactGuard/wiki/Maintenance-Planner) · [Recovery implementation](https://github.com/alexphillips-dev/ImpactGuard/blob/main/internal/recovery/recovery.go)
 
 ## Try the CLI with synthetic data
 
@@ -56,7 +56,7 @@ This sample shows the format with illustrative values. Omit `restore_drill` unti
 }
 ~~~
 
-ImpactGuard evaluates operator records against the selected snapshot. The capture and relevant source observations must be current, the affected scope must be complete, and backups older than 30 days leave readiness unknown. The scope incorporates observed workload and storage relationships and can change when Docker mount or network settings change. For a VM whose live and next-start mappings differ, the expected drill scope includes the relevant saved disk or network definition. Reassess the scope and run a new drill when the recorded configuration changes. [Recovery catalog design](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/docs/phases/PHASE_4_RECOVERY.md)
+ImpactGuard evaluates operator records against the selected snapshot. The capture and relevant source observations must be current, the affected scope must be complete, and backups older than 30 days leave readiness unknown. The scope incorporates observed workload and storage relationships and can change when Docker mount or network settings change. For a VM whose live and next-start mappings differ, the expected drill scope includes the relevant saved disk or network definition. Reassess the scope and run a new drill when the recorded configuration changes. [Recovery catalog design](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/phases/PHASE_4_RECOVERY.md)
 
 ## Use the checklist during maintenance
 

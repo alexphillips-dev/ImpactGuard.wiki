@@ -20,7 +20,7 @@ This example uses synthetic container names.
 }
 ~~~
 
-Use `requires` for an application prerequisite and `routes_to` when a proxy depends on its upstream. Each entry needs two different, uniquely named installed containers. The version 1 catalog accepts up to 256 distinct entries and 64 KiB. Keep the directory and input files root-owned, with write permissions reserved for the owner. The collector opens regular files in the fixed plugin directory. When changing a file, validate the proposed JSON and replace it using a same-directory rename. [Catalog format and matching rules](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/docs/integrations/OPERATOR_DEPENDENCIES.md)
+Use `requires` for an application prerequisite and `routes_to` when a proxy depends on its upstream. Each entry needs two different, uniquely named installed containers. The version 1 catalog accepts up to 256 distinct entries and 64 KiB. Keep the directory and input files root-owned, with write permissions reserved for the owner. The collector opens regular files in the fixed plugin directory. When changing a file, validate the proposed JSON and replace it using a same-directory rename. [Catalog format and matching rules](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/OPERATOR_DEPENDENCIES.md)
 
 ## Add reviewed Caddy routes
 
@@ -56,7 +56,7 @@ Example `caddy-routes.json` content.
 }
 ~~~
 
-Caddy matching uses a static internal container name and numeric port. The proxy needs one active user-defined Docker network, and the upstream needs an observed active attachment to that same network. Caddy names match case-insensitively and allow a trailing DNS dot. Dynamic upstreams, external targets, IP addresses, ambiguous names, and unverified network scope can leave coverage partial. A matched route remains inferred and carries **Caddy route configuration** evidence. Keep a reviewed copy containing only the necessary route information. [Caddy matching implementation](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/internal/collector/operator_caddy.go)
+Caddy matching uses a static internal container name and numeric port. The proxy needs one active user-defined Docker network, and the upstream needs an observed active attachment to that same network. Caddy names match case-insensitively and allow a trailing DNS dot. Dynamic upstreams, external targets, IP addresses, ambiguous names, and unverified network scope can leave coverage partial. A matched route remains inferred and carries **Caddy route configuration** evidence. Keep a reviewed copy containing only the necessary route information. [Caddy matching implementation](https://github.com/alexphillips-dev/ImpactGuard/blob/main/internal/collector/operator_caddy.go)
 
 ## Review and maintain the catalog
 

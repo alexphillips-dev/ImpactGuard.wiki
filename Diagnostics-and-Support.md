@@ -16,7 +16,7 @@ Open **Diagnostics** to see the currently available capture, source coverage, an
 3. Under **Support file**, open **Preview support file** to review what will be shared.
 4. Choose **Download sanitized JSON** to save `impactguard-diagnostics.json`. The download happens locally. If server diagnostics are unavailable, you can still save a browser-only file with the request outcomes it recorded.
 
-The preview and the download use a bounded summary. For example, the file shows a pending or expired file-location check as needing revalidation. [Diagnostics implementation and schema](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/docs/testing/DIAGNOSTICS.md)
+The preview and the download use a bounded summary. For example, the file shows a pending or expired file-location check as needing revalidation. [Diagnostics implementation and schema](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/testing/DIAGNOSTICS.md)
 
 ## What the support file includes
 
@@ -31,4 +31,4 @@ The sanitized file uses categories, counts, and relative age bands. Host and com
 
 ## Report an issue
 
-Include the ImpactGuard and Unraid versions, the tab and action, what you expected, what happened, and whether it happens again after a fresh capture. For coverage or storage problems, include the collector status and reason and whether Docker, VM Manager, or Mover was active. Attach the sanitized JSON. If an image explains the problem, crop it to the relevant controls and remove identifying details. Report suspected vulnerabilities privately to the repository owner. [GitHub Issues](https://github.com/alexphillips-dev/ImpactGuard/issues/new/choose) · [Security policy](https://github.com/alexphillips-dev/ImpactGuard/blob/dev/SECURITY.md)
+Include the ImpactGuard and Unraid versions, the tab and action, what you expected, what happened, and whether it happens again after a fresh capture. For coverage or storage problems, include the collector status and reason and whether Docker, VM Manager, or Mover was active. Attach the sanitized JSON. If an image explains the problem, crop it to the relevant controls and remove identifying details. Report suspected vulnerabilities privately to the repository owner. [GitHub Issues](https://github.com/alexphillips-dev/ImpactGuard/issues/new/choose) · [Security policy](https://github.com/alexphillips-dev/ImpactGuard/blob/main/SECURITY.md)
