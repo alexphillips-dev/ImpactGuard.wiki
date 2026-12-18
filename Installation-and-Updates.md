@@ -37,6 +37,8 @@ The Dependency Map opens first. Select a component and inspect the source and ag
 
 The stable and dev manifests each pin a versioned archive by SHA-256. The package installer verifies staged bytes, preserves the runtime snapshot during a normal upgrade, and keeps the active archive plus one verified rollback archive when available. If activation fails and a verified predecessor exists, the installer attempts to restore that package and its watcher. A host with an enrolled release key requires a signed package through the separate verified install path. [Changelog](https://github.com/alexphillips-dev/ImpactGuard/blob/main/CHANGELOG.md) · [Package verification and signed installation](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_DEV_PACKAGE.md)
 
+Before the watcher starts, ImpactGuard checks the installation path and tests whether the analysis worker can start without root privileges. This check needs no saved inventory. If it fails, check the installed version and keep any failure code from the plugin log. Leave shared directory and snapshot permissions unchanged. [Analysis worker activation](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/integrations/UNRAID_DEV_PACKAGE.md#analysis-worker-activation)
+
 ## Switch channels
 
 **Check for Updates** follows the installed channel. Both channels use the same plugin name in Unraid.

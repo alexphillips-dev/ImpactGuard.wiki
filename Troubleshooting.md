@@ -6,6 +6,7 @@ Check your **ImpactGuard version**, **Unraid version**, and the age of the displ
 
 | What you see | What to check |
 | --- | --- |
+| Capture succeeds but the map stays on **Snapshot unavailable** | Update to stable **2026.12.18.02** or later, hard-refresh the WebGUI and try **Refresh**. If the map still fails, open **Diagnostics** in the same page and share any worker code or the browser-only support file. Keep the raw snapshot private. [Worker failure guidance](https://github.com/alexphillips-dev/ImpactGuard/wiki/Diagnostics-and-Support#when-the-analysis-worker-fails) |
 | ImpactGuard is missing from the navigation after an update | Confirm the installed version in **Plugins**, hard-refresh the WebGUI, and open **ImpactGuard** from the main navigation. Use the plugin's launch link if your theme places it elsewhere. |
 | A request asks you to sign in | Sign in again through the Unraid WebGUI and reload ImpactGuard before retrying. |
 | **Inventory refresh is busy or rate-limited** | Wait for the current operation or retry interval. The page can show the latest saved capture during that time. Try **Refresh** once after waiting if the capture stays old. |

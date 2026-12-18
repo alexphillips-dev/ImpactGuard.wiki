@@ -9,6 +9,10 @@ Open **Diagnostics** to see the currently available capture, source coverage, an
 - Open **Saved Docker template findings** when available to see local filenames and the reasons for limited coverage. This is useful when you want to distinguish an installed container from an offline configuration.
 - Open the separate **Findings** tab for current confirmed missing paths associated with running workloads and missing configured Docker networks. [Findings](https://github.com/alexphillips-dev/ImpactGuard/wiki/Findings)
 
+## When the analysis worker fails
+
+If the server summary is unavailable, check for a code such as `worker_permission_denied` or `worker_timeout`. The browser-only support file includes this code under `checks` when the Diagnostics request reports it. Choose **Reload diagnostics** to try again. A successful retry clears the code. [Worker codes and meanings](https://github.com/alexphillips-dev/ImpactGuard/blob/main/docs/testing/DIAGNOSTICS.md#analysis-worker-failures)
+
 ## Create a support file
 
 1. Reproduce the issue in ImpactGuard. Stay in the same page so the download can include the relevant browser activity.
